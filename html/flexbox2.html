@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>flexbox2</title>
+    <style>
+        .container{
+            width: 500px;
+        }
+        .flexbox{
+            display: flex;
+            flex-direction: row;
+            
+        }
+        .innerflex{
+            display: flex;
+            flex-direction: column;
+            vertical-align: center;
+        }
+        .profile{
+            width: 50px;
+            border-radius: 25px;
+            margin-bottom: 10px;
+            margin-right: 10px;
+        }
+        .follow{
+            background-color: rgb(120, 82, 178);
+            color: white;
+            font-size: 16px;
+            border-width: 1px;
+            border-style: solid;
+            border-color: white;
+            border-radius: 2px;
+            padding-top: 8px;
+            padding-bottom: 8px;
+            padding-left: 15px;
+            padding-right: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="flexbox">
+            <img class="profile"src="channels4_profile.jpg" alt="unable to load">
+            <div class="innerflex">oliver
+                <div>the cat popular</div>
+            </div>
+            
+            <button class="follow">follow</button>
+        </div>
+        <div  class="flexbox">
+            <img class="profile"src="channels4_profile.jpg" alt="unable to load">
+            <div class="innerflex">oliver
+                <div>the cat popular</div>
+            </div>
+            <button class="follow">follow</button>
+        </div>
+        <div  class="flexbox">
+            <img class="profile"src="channels4_profile.jpg" alt="unable to load">
+            <div class="innerflex">oliver
+                <div>the cat popular</div>
+            </div>
+            <button class="follow">follow</button>
+        </div>
+
+    </div>
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>flexbox1</title>
+    <style>
+        .container {
+            border-width: 2px;
+            border-style: solid;
+            border-color: grey;
+            width: 300px;
+        }
+        .flexbox{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 6px;
+            padding-bottom: 6px;
+            padding-left: 12px;
+            padding-right: 12px;
+           
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="flexbox">
+            <div >home</div>
+            <div class="notification">14</div>
+        </div>
+        <div class="flexbox">
+            <div >Notifications</div>
+            <div  class="notification">3</div>
+        </div>
+        <div class="flexbox">
+            <div>Message</div>
+            <div  class="notification">5</div>
+        </div>
+    </div>
+</body>
+</html>
